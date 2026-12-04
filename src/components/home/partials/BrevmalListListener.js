@@ -15,7 +15,7 @@ class BrevmalListListener extends React.Component {
                             _.isEqual(brevmalList[i], brevmal) &&
                             brevmal !== null
                         ) {
-                            this.props.selectBrevmal(brevmal);
+                            this.props.selectBrevmal(brevmal.malID);
                         }
                     }
                 } catch (e) {
